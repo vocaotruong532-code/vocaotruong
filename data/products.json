@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Cà phê Buôn Ma Thuột",
+    "price": 250000
+  },
+  {
+    "id": 2,
+    "name": "Rượu cần Tây Nguyên",
+    "price": 450000
+  },
+  {
+    "id": 3,
+    "name": "Cơm lam",
+    "price": 80000
+  },
+  {
+    "id": 4,
+    "name": "Gà nướng Bản Đôn",
+    "price": 350000
+  },
+  {
+    "id": 5,
+    "name": "Măng khô rừng",
+    "price": 180000
+  }
+]
